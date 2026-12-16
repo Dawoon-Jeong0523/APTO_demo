@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>APTO | Technology Investment Studio</title>
+<meta name="description" content="Explore how AI-enabling trade has changed. Compare two research portfolios and choose a technical milestone for your next funding decision.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e303f'/%3E%3Cpath d='M5 26 15 5h4L9 26m4 0 8-15 6 15h-5l-2-6-3 6' fill='%2365d9bc'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box}
+:root{--ink:#112f40;--muted:#506777;--navy:#0d2c3e;--green:#007566;--green2:#108578;--mint:#bfe8dd;--rust:#bf572d;--line:#d8e2e6;--light:#edf4f5;--bg:#f3f7f8;--white:#fff;--accent:#85e3c1;--alert:#9e3a24;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.5;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+body{margin:0}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;font-weight:600;padding:0;transition:background .15s,color .15s}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #319dc0;outline-offset:3px}#main:focus{outline:none}svg{display:block;max-width:100%}button svg{flex:none}p,h1,h2,h3,h4{margin:0}h1,h2,h3{line-height:1.18}h1{font-weight:650;font-size:clamp(1.75rem,3vw,2.45rem);letter-spacing:-.042em}h2{font-weight:650;letter-spacing:-.024em;font-size:1.28rem}h3{font-size:1.08rem;letter-spacing:-.02em}small,.small{font-size:.875rem;color:var(--muted)}.muted{color:var(--muted)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.wrap{margin:auto;width:min(1190px,92%)}
+header{background:var(--navy);color:white}.head,.brand,.tools,.tools button,nav button,.row,.start,.primary,.secondary,.txt,.flaglabel,.dots,.legend,.hgroup,.sumrow,.stepper,.actions,.value,.marker,.chips{display:flex;align-items:center}
+.head{min-height:73px;gap:19px}.brand{font-size:1.43rem;letter-spacing:.055em;gap:8px;font-weight:760}.name{font-size:1.03rem;padding-left:19px;border-left:1px solid #ffffff38;color:#e2edf0;font-weight:500}.tools{margin-left:auto;gap:7px}.tools button{color:#deebef;font-size:.89rem;gap:8px;border-radius:7px;padding:10px 12px}.tools button:hover{background:#ffffff18}.tools .light{background:#fff;color:var(--ink);padding-inline:16px;margin-left:8px}.tools .light:hover{background:#dff2ec}
+nav{background:white;border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:clamp(18px,3.3vw,54px);overflow:auto;scrollbar-width:none}nav button{flex:none;gap:9px;color:var(--muted);padding:17px 1px 15px;border-bottom:3px solid transparent;font-size:.945rem;font-weight:550}nav button[aria-current],nav button:hover{color:var(--green);border-color:var(--green)}
+.top,.row,.sumrow{justify-content:space-between;gap:12px}.top{display:flex;align-items:flex-end;margin:34px 0 24px}.top p{margin-top:9px;color:var(--muted);line-height:1.45}.kicker,.label{letter-spacing:.105em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:var(--green)}.kicker{margin-bottom:9px}.label{color:var(--muted);letter-spacing:.075em}.segment{display:inline-flex;background:#e5edef;padding:4px;border-radius:9px;gap:3px;max-width:100%}.segment button{color:var(--muted);padding:8px 16px;font-size:.93rem;white-space:nowrap;border-radius:6px}.segment button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #1430421f;color:var(--ink)}.segment button:hover{color:var(--green)}
+.two,.split,.duo,.columns,.three{display:grid;gap:20px;align-items:stretch}.two{grid-template-columns:minmax(0,1.94fr) minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.duo{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,1fr)}.columns{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.card,.hero,.choice{min-width:0;padding:clamp(20px,2.25vw,32px);background:white;border-radius:15px;border:1px solid var(--line);box-shadow:0 2px 4px #142d3c03}
+.hero{background:var(--navy);color:#fff;border-color:var(--navy);display:flex;flex-direction:column;position:relative;overflow:hidden}.hero>*{position:relative}.hero .label,.hero .small{color:#c0d6df}.hero h2{font-size:1.47rem;margin-bottom:13px}.hero .primary{background:var(--accent);color:#08382f;justify-content:center;width:100%;margin-top:auto}.hero .primary:hover{background:#a7f2d9}.hero p{color:#deebee;margin-bottom:22px}.hero .mega{font-size:clamp(4.5rem,7vw,6rem);line-height:1.1;font-weight:550;letter-spacing:-.065em;color:var(--accent);margin:11px 0}.hero .flare{position:absolute;right:-20px;top:-18px;opacity:.19;pointer-events:none}.hero hr{width:100%;border-color:#ffffff32}.hero .small{margin-bottom:10px}.primary,.secondary{display:inline-flex;justify-content:center;gap:10px;line-height:1.35;padding:13px 21px;border:1px solid transparent;border-radius:8px;font-size:.96rem;font-weight:650}.primary{background:var(--green);color:white}.primary:hover{background:#005f54}.secondary{background:#fff;color:var(--ink);border-color:#b7c9d0}.secondary:hover,.chip:hover{background:var(--light)}.txt{font-size:.89rem;color:var(--green);gap:6px;font-weight:600}.txt:hover{text-decoration:underline}
+.hgroup,.start{gap:12px}.tag,.badge{display:inline-flex;align-items:center;white-space:nowrap;font-size:.82rem;font-weight:600;border-radius:6px;padding:5px 9px;background:var(--light);color:#48606f}.badge{color:#076b59;background:#e4f5ee}.chart .row.startline{padding-bottom:18px;border-bottom:1px solid var(--line)}.chart{display:flex;flex-direction:column;justify-content:space-between}.flaglabel{gap:11px;font-size:1.09rem;font-weight:620}.flaglabel svg{box-shadow:0 0 0 1px #132c3922;border-radius:3px}.meter+.meter{margin-top:19px}.meter{margin-top:17px}.meter .row{margin-bottom:10px}.value{gap:7px;color:var(--muted);font-size:.93rem}.value b{font-size:1.92rem;line-height:1.1;color:var(--ink);letter-spacing:-.03em}.us{color:var(--green)}.cn{color:var(--rust)}.meter .bar{display:grid;grid-template-columns:repeat(103,1fr);gap:clamp(1px,.16vw,2.7px);height:42px}.bar i{background:#e4ebee;border-radius:1.3px}.bar i.on{background:currentColor}.chart .footnote{margin-top:25px;padding-top:16px;border-top:1px solid var(--line)}.legend{gap:8px;font-size:.875rem;color:var(--muted);flex-wrap:wrap}.legend i{width:10px;height:10px;border-radius:2px;background:var(--c,#c8d6dc)}.history{margin-top:20px;display:grid;grid-template-columns:1fr 1.5fr;align-items:center;gap:45px;padding-block:24px}.history h2{margin:6px 0 9px;font-size:1.37rem}.history svg{width:100%;max-height:150px}.history p{font-size:.96rem;color:var(--muted)}.history .txt{margin-top:10px}
+footer.wrap{display:flex;align-items:center;justify-content:space-between;gap:17px;padding:21px 0 28px;font-size:.82rem;color:var(--muted)}footer b{color:var(--ink);letter-spacing:.055em;margin-right:9px}
+.card p,.choice p{color:var(--muted);margin-top:10px}.choice{display:block;text-align:left;font-weight:400;position:relative;cursor:pointer}.choice[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--green);border-color:var(--green);background:#fbfffe}.choice:hover{border-color:var(--green)}.radio{display:block;width:21px;height:21px;border:1px solid #8da0aa;border-radius:50%}.choice[aria-pressed=true] .radio{border:6px solid var(--green)}.choice strong{display:block;font-size:1.48rem;letter-spacing:-.025em;margin-top:14px}.choice .desc{display:block;margin:6px 0 16px;color:var(--muted)}.choice .meta{display:block;font-weight:600;font-size:1.06rem;margin-top:18px}.choice .marker{margin:10px 0 18px}.marker{gap:3px;height:12px;border-radius:5px;overflow:hidden}.marker i{height:100%;flex:none}.actions{gap:12px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}.spaced{margin-top:20px}.clear{border:none;background:transparent;padding:0;box-shadow:none}.chips{flex-wrap:wrap;gap:7px}.chip{font-size:.9rem;border:1px solid var(--line);border-radius:7px;padding:8px 14px}.chip[aria-pressed=true]{border-color:var(--green);color:var(--green);background:#e5f5f1}
+.line{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}.slider{margin-top:15px}.slider label,.numberlabel{font-size:.94rem;font-weight:550}.slider .row{margin-bottom:5px}input[type=number]{width:68px;text-align:center;border:1px solid #bdcfd6;background:#fff;padding:5px 3px;border-radius:6px;font-weight:600;font-size:1rem;appearance:textfield;-moz-appearance:textfield}input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}input[type=range]{display:block;accent-color:var(--green);width:100%;height:17px;cursor:pointer;margin:0}.notice,.warn{padding:13px 16px;font-size:.9rem;background:#eaf5f2;color:#145c54;border-radius:9px;line-height:1.45}.warn{background:#fff0e9;color:var(--alert)}.result{background:#eef7f5;padding:16px 20px;border-radius:10px;margin:18px 0}.result .big,.big{font-size:2.65rem;line-height:1;font-weight:600;letter-spacing:-.04em}.big{color:var(--green)}.score{font-size:1.25rem;letter-spacing:-.025em;font-weight:650}.planbar{display:flex;gap:2px;height:30px;margin-top:7px}.planbar i{border-radius:3px;display:grid;place-items:center;font-style:normal;font-size:.9rem;font-weight:600;min-width:0;overflow:hidden}.summaryrow{padding:12px 0 0}.summaryrow label{font-size:.94rem}.summaryrow.active{color:var(--green);font-weight:700}.plans .legend{margin:16px 0 5px}.plans .legend i:not(:first-child){margin-left:9px}.plans .card{padding:24px}.labelmark{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--muted);font-size:.88rem}.amount{display:flex;gap:6px;align-items:center}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{border-bottom:1px solid var(--line);padding:11px 5px;text-align:right}th:first-child,td:first-child{text-align:left}thead th{font-size:.84rem;color:var(--muted);font-weight:600}tr:last-child td{border-bottom:0}.amt .row{padding:7px 0}.amt input{width:82px}.amt{margin-top:7px}hr{border:0;border-top:1px solid var(--line);margin:18px 0}.graphic{width:100%;margin:20px 0;background:#f1f7f8;border:1px solid #dfebeb;border-radius:12px}.graphic svg{width:100%}.target{font-size:1.22rem;font-weight:600;line-height:1.35;letter-spacing:-.015em}.fact{display:grid;grid-template-columns:minmax(100px,.7fr) 1.8fr;gap:16px;font-size:.94rem;padding:13px 0;border-bottom:1px solid var(--line)}.fact span{color:var(--muted)}.fact:last-child{border:0}.card textarea,.card select{display:block;width:100%;border:1px solid #bccfd6;border-radius:8px;padding:10px;background:#fff;margin-top:8px}.card textarea{resize:vertical}.card select{appearance:none;background-image:url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" stroke="%232b4e5c"%3E%3Cpath d="m5 7 5 5 5-5"/%3E%3C/svg%3E');background-repeat:no-repeat;background-size:19px;background-position:right 12px center;padding-right:37px;white-space:normal}.et{font-size:.92rem}.et td,.et th{text-align:left}.et td:last-child{white-space:nowrap;text-align:right}.et tbody tr:first-child td{padding-top:15px}.et tbody tr:last-child td{padding-bottom:15px}
+dialog{border:none;border-radius:16px;width:min(750px,94vw);padding:0;max-height:91dvh;color:var(--ink);box-shadow:0 18px 90px #00142336}dialog::backdrop{background:#08273393}#sheet{padding:30px}#sheet .toolbar{justify-content:space-between;display:flex;align-items:center;margin-bottom:18px}#sheet .toolbar button{padding:7px;background:var(--light);border-radius:50%}.brief h2{font-size:1.65rem;margin:7px 0 12px}.brief h3,#sheet h3{margin:18px 0 6px}.brief p,#sheet p{margin:7px 0}.brief{overflow-wrap:anywhere}.brief td{padding:7px}.brief .decision{background:var(--light);padding:12px 16px;border-radius:8px;margin-top:16px}.brief .decision p{white-space:pre-wrap}.brief th{white-space:normal}#print{display:none}.methods .small{margin-top:16px}
+@media(max-width:1000px){.name{font-size:.94rem}.head{gap:13px}.tools{gap:2px}.tools button{padding:9px}.tools button span:nth-child(2){display:none}.tools button.light span:nth-child(2){display:inline}.two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}nav .wrap{gap:25px}nav button{font-size:.88rem}.history{gap:20px}.card,.hero{padding:21px}.history svg{max-height:none}.split{grid-template-columns:1fr 1.15fr}.row{flex-wrap:wrap}.card .slider .row{flex-wrap:nowrap}.top{margin-top:26px}.et td:last-child{white-space:normal}}
+@media(max-width:800px){.two,.split,.columns,.history{grid-template-columns:1fr}.card,.choice,.hero,.plans .card{padding:19px}.top{flex-direction:column;align-items:flex-start;margin:23px 0 18px}.hero .mega{margin:5px 0;font-size:3.8rem}.hero h2{font-size:1.3rem}.hero p{margin-bottom:18px}.two,.duo,.split,.columns{gap:14px}.history,.spaced{margin-top:14px}.hero .primary{min-height:46px}.card h2{font-size:1.15rem}.history svg{max-height:164px}.meter .bar{height:32px}.top p{font-size:.95rem}footer.wrap{flex-wrap:wrap;gap:8px}footer.wrap span:first-child{display:none}nav button{padding:14px 1px 12px}nav .wrap{gap:23px}.hgroup{flex-wrap:wrap}.head{gap:10px}.name{border:0;padding:0;font-size:.85rem;max-width:135px;line-height:1.3}.brand{font-size:1.18rem}.brand svg{width:27px}.tools button.light{margin:0}.flaglabel{font-size:1rem}.label{font-size:.74rem}}
+@media(max-width:610px){.duo,.three{grid-template-columns:1fr}.card,.hero,.choice,.plans .card{border-radius:12px}.wrap{width:92%}.head{min-height:65px}.tools button.light span:nth-child(2){display:none}.tools button.light{padding:9px}.tools button{padding:8px}.tools button svg{width:18px}.brand{gap:5px}.name{font-size:.77rem;max-width:120px}.head{gap:7px}.top .segment{align-self:stretch}.top .segment button{flex:1}.value b{font-size:1.6rem}.value{font-size:.83rem}.meter .bar{gap:1px}.top h1{font-size:1.73rem}.actions button{flex:1}.actions{gap:7px}.actions .primary,.actions .secondary{padding:11px 10px;font-size:.9rem}.legend{font-size:.81rem}.history{gap:15px}.tag,.badge{font-size:.76rem;white-space:normal}.segment button{padding:8px 12px;font-size:.865rem}.label{font-size:.73rem}.chart .footnote{margin-top:18px;gap:9px}.hero .mega{font-size:3.5rem}#sheet{padding:17px}.fact{font-size:.88rem;gap:8px;grid-template-columns:1fr 1.65fr}.summaryrow label{font-size:.85rem}.score{font-size:1.08rem}.plans .legend{gap:5px}.plans .legend i:not(:first-child){margin-left:3px}table{font-size:.825rem}th,td{padding:8px 3px}input[type=number]{width:57px}.et{font-size:.85rem}.brief td{padding:5px 3px}.brief h2{font-size:1.3rem}.amt .row{flex-wrap:nowrap}.amt input{width:61px}}
+@media(max-width:380px){.name{max-width:90px;font-size:.7rem}.tools button{padding:6px}.tools button.light{padding:6px}.segment button{font-size:.8rem;padding-inline:9px}.wrap{width:94%}.card,.hero,.choice,.plans .card{padding:15px}.value{gap:3px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@page{size:letter portrait;margin:.58in}
+@media print{body>*:not(#print),dialog[open],dialog::backdrop{display:none!important}#print{display:block}body,:root{background:white;color:#122f3e;font-size:11.5pt;line-height:1.35}#print .brief{width:100%}#print .brief p{margin:6px 0}#print .brief h3{margin-top:14px}.brief .decision{border:1px solid #b3cbd0}.brief table{font-size:10.5pt}th,td{padding:6px!important}#print .brief h2{font-size:20pt}}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+<div class="brand"><svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true"><path fill="#72e1bf" d="M0 31 14 4h6L6 31zm10 0 12-23 12 23h-7l-5-11-6 11z"/></svg>APTO</div>
+<div class="name">Technology Investment Studio</div>
+<div class="tools"><button data-act="methods" aria-label="Methods and sources" title="Methods and sources"><span data-icon="info"></span><span>Methods</span></button><button data-act="reset" aria-label="Reset session" title="Reset session"><span data-icon="reset"></span><span>Reset</span></button><button data-act="brief" class="light" aria-label="Decision brief" title="Decision brief"><span data-icon="brief"></span><span>Decision brief</span></button></div>
+</div></header>
+<nav aria-label="Studio screens"><div id="tabs" class="wrap"></div></nav>
+<main class="wrap" id="main" tabindex="-1"></main>
+<footer class="wrap"><span><b>APTO</b> Research workshop</span><span>Scenarios use visitor assumptions. No live forecasts.</span><button class="txt" data-act="methods">Data &amp; methods</button></footer>
+<dialog id="modal" aria-labelledby="modal-title"><div id="sheet"></div></dialog>
+<div id="print"></div><div role="status" id="announce" class="sr"></div>
+<noscript>This interactive workshop requires JavaScript.</noscript>
+<script>/* APTO booth arithmetic. Use normalized, reviewed data for forecast comparisons. */
+(function () {
+  'use strict';
+
+  // Mirror the versioned acceptance fixture so the standalone page needs no file access.
+  const defaults = Object.freeze({
+    basket: 103, held: 53, rival_final: 69, losses: 4,
+    reference_entries: 6, extra_entries: 0, prevented_exits: 0
+  });
+  const nonnegative = x => Number.isSafeInteger(x) && x >= 0;
+  const isRecord = x => x !== null && typeof x === 'object' && !Array.isArray(x);
+
+  function evaluate(input = {}) {
+    if (!isRecord(input)) throw new TypeError('Expected a scenario object.');
+    const s = { ...defaults, ...input };
+    for (const key of Object.keys(defaults)) {
+      if (!nonnegative(s[key])) throw new RangeError(key + ' must be a nonnegative integer.');
+    }
+    if (!s.basket || s.held > s.basket || s.rival_final > s.basket) {
+      throw new RangeError('Country counts must fit within a nonempty basket.');
+    }
+    if (s.losses > s.held) throw new RangeError('Losses exceed initial holdings.');
+    if (s.prevented_exits > s.losses) throw new RangeError('Prevented exits exceed baseline losses.');
+    const entries = s.reference_entries + s.extra_entries;
+    if (entries > s.basket - s.held) throw new RangeError('Entries exceed initially unheld goods.');
+    const retained = s.held - s.losses + s.prevented_exits;
+    const total = retained + entries;
+    const target = s.rival_final === s.basket ? null : s.rival_final + 1;
+    return {
+      retained, new: entries, total, rival: s.rival_final, lead_target: target,
+      need_to_tie: Math.max(0, s.rival_final - total),
+      need_to_lead: target === null ? null : Math.max(0, target - total)
+    };
+  }
+
+  // All four allocations and the spending limit use integer USD millions.
+  function budget(allocations, limit = 1000) {
+    if (!Array.isArray(allocations) || allocations.length !== 4) {
+      throw new TypeError('Provide exactly four allocations.');
+    }
+    if (!nonnegative(limit)) throw new RangeError('Invalid spending limit.');
+    let remaining = limit;
+    for (const amount of allocations) {
+      if (!nonnegative(amount)) throw new RangeError('Use whole, nonnegative USD millions.');
+      if (amount > remaining) throw new RangeError('Allocations exceed the budget.');
+      remaining -= amount;
+    }
+    return remaining;
+  }
+
+  function cagr(start, target, years) {
+    if (![start, target, years].every(Number.isFinite) || start <= 0 || target < 0 || years <= 0) {
+      return null;
+    }
+    const rate = (target / start) ** (1 / years) - 1;
+    return Number.isFinite(rate) ? rate : null;
+  }
+
+  // The caller verifies the capability has at least eight eligible years.
+  // A missing or unsupported observation is unscored, not a failed jump.
+  function jump(input) {
+    if (!isRecord(input)) return null;
+    const { direction, prior, current, n_positive, gain_log10 } = input;
+    if (!nonnegative(n_positive) || n_positive < 40) return null;
+    if (gain_log10 !== undefined) {
+      return Number.isFinite(gain_log10) ? gain_log10 > 0.10 : null;
+    }
+    if (!Number.isFinite(prior) || !Number.isFinite(current) || prior <= 0 || current <= 0) return null;
+    // Compare the unrounded ratio to avoid log roundoff at equality.
+    if (direction === 'higher') return current / prior > 10 ** 0.10;
+    if (direction === 'lower') return prior / current > 10 ** 0.10;
+    return null;
+  }
+
+  const text = x => typeof x === 'string' && x.trim() !== '';
+  function sameSettings(a, b) {
+    if (a === b) return typeof a === 'boolean' || text(a) || Number.isFinite(a) || a === null;
+    if (Array.isArray(a) && Array.isArray(b)) {
+      return a.length === b.length && a.every((v, i) => sameSettings(v, b[i]));
+    }
+    if (!isRecord(a) || !isRecord(b)) return false;
+    const keys = Object.keys(a);
+    return keys.length === Object.keys(b).length &&
+      keys.every(k => Object.prototype.hasOwnProperty.call(b, k) && sameSettings(a[k], b[k]));
+  }
+
+  // Inputs are already normalized by the trusted import layer. It verifies
+  // receipts, versions, timestamps, units, baseline notes and release approval.
+  // Returns signed P2 minus P1 in percentage points, or null when incomparable.
+  function compareForecasts(a, b) {
+    const reviewed = x => isRecord(x) && x.reviewed === true &&
+      x.status === 'completed' && x.partial === false &&
+      Number.isFinite(x.probability) && x.probability >= 0 && x.probability <= 1;
+    if (!reviewed(a) || !reviewed(b)) return null;
+    const [p1, p2] = a.arm === 'P1' ? [a, b] : [b, a];
+    if (p1.arm !== 'P1' || p2.arm !== 'P2') return null;
+    for (const key of ['event_id', 'snapshot_id', 'cutoff']) {
+      if (!text(p1[key]) || p1[key] !== p2[key]) return null;
+    }
+    for (const key of ['mode', 'rule_version', 'baseline_hash', 'replicate']) {
+      if (p1[key] !== p2[key]) return null;
+    }
+    if (p1.settings_hash !== undefined || p2.settings_hash !== undefined) {
+      if (!text(p1.settings_hash) || p1.settings_hash !== p2.settings_hash) return null;
+    } else if (!isRecord(p1.settings) || !Object.keys(p1.settings).length) return null;
+    if ((p1.settings !== undefined || p2.settings !== undefined) &&
+        !sameSettings(p1.settings, p2.settings)) return null;
+    return (p2.probability - p1.probability) * 100;
+  }
+
+  const api = Object.freeze({ evaluate, budget, cagr, jump, compareForecasts });
+  if (typeof window !== 'undefined') window.AptoModel = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})();
+</script>
+<script>(function(){
+'use strict';
+const M=window.AptoModel, $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const routes=['Trade landscape','Opportunities','Investment plans','Technology test','Evidence review'];
+const icons={
+chart:'M3 3v18h18 M8 16v-5m5 5V5m5 11V8',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+tune:'M3 7h4m5 0h9M3 17h9m5 0h4 M12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0',
+chip:'M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3',
+book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14',info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5m0-9v.5',
+reset:'M3 4v6h6M3 10a9 9 0 1 1 2 8',brief:'M6 2h8l5 5v15H5V2zM13 2v6h6M9 12h6m-6 4h6',
+close:'M5 5l14 14M5 19L19 5',print:'M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 12h1'
+};
+const icon=name=>`<svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[name]}"/></svg>`;
+const escapeText=t=>String(t).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
+const fresh=()=>({page:0,year:2023,plan:0,net:3,loss:4,base:6,extra:[3,1],saved:[0,2],funds:[[450,350,100,100],[200,250,350,200]],tech:0,reach:10,gain:130,event:1,arm:2,note:'',usd:100,target:150,years:12});
+let s=fresh();
+const money=n=>'$'+n.toLocaleString('en-US')+'M';
+const names=['Research','Prototypes & testing','Process improvement','Workforce training'];
+const colors=['#007566','#42a998','#e4a068','#859eb7'];
+const plans=['A. Entry','B. Retention'];
+const history={2007:[74,44],2023:[53,66]};
+const facts=()=>history[s.year], poss=()=>103-facts()[0];
+const calc=(p=-1)=>M.evaluate({held:facts()[0],rival_final:facts()[1]+s.net,losses:s.loss,reference_entries:s.base,extra_entries:p===-1?0:s.extra[p],prevented_exits:p===-1?0:s.saved[p]});
+const budgetOK=p=>{try{M.budget(s.funds[p]);return true}catch{return false}};
+const headline=(label,h,d,extra='')=>`<div class="top"><div><div class="kicker">${label}</div><h1>${h}</h1><p>${d}</p></div>${extra}</div>`;
+const go=(i,text,c='primary')=>`<button class="${c}" data-page="${i}">${text}</button>`;
+const segment=(key,choices,active,cls='segment')=>`<div role="group" aria-label="${key} selection" class="${cls}">${choices.map((title,i)=>`<button data-set="${key}" data-i="${i}" aria-pressed="${i===active}">${title}</button>`).join('')}</div>`;
+const badge=t=>`<span class="badge">${t}</span>`;
+const legend=(color,label)=>`<i style="--c:${color}"></i><span>${label}</span>`;
+const flag=(us)=>`<svg width="32" height="22" viewBox="0 0 32 22" aria-hidden="true">${us?`<path fill="#fff" d="M0 0h32v22H0z"/>${Array.from({length:7},(_,n)=>`<rect x="0" y="${n*44/13}" width="32" height="${22/13}" fill="#b64248"/>`).join('')}<rect width="14" height="12" fill="#2c4a71"/>${Array.from({length:20},(_,n)=>`<circle cx="${2+n%5*2.5}" cy="${2+Math.floor(n/5)*2.6}" r=".65" fill="white"/>`).join('')}`:`<path fill="#ce382d" d="M0 0h32v22H0z"/><path fill="#ffe483" d="m6 3 1 3h3L7.5 8l1 3L6 9l-2.5 2 1-3L2 6h3z"/><g fill="#ffe483">${[[11,2.6],[13.5,5.1],[13.5,8.4],[11,11]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="1"/>`).join('')}</g>`}</svg>`;
+const meter=(us,v)=>`<div class="meter"><div class="row"><span class="flaglabel">${flag(us)}${us?'United States':'China'}</span><span class="value"><b>${v}</b> / 103</span></div><div class="bar ${us?'us':'cn'}" aria-hidden="true">${Array.from({length:103},(_,i)=>`<i class="${i<v?'on':''}"></i>`).join('')}</div></div>`;
+const flare=`<svg class="flare" width="160" height="150" viewBox="0 0 160 150" aria-hidden="true">${Array.from({length:11},(_,i)=>`<path d="M${10*i} 0v${8+i*6}l66 66h100" fill="none" stroke="#8aeaca" stroke-width="1.3"/>`).join('')}</svg>`;
+const historyChart=()=>`<svg viewBox="0 0 540 152" role="img" aria-label="Endpoints only. U.S. export breadth went from 74 to 53. China went from 44 to 66." font-family="inherit" font-size="15" font-weight="600">
+<path d="M136 29v110m264-110v110" stroke="#d6e4e7"/><g fill="#4b6675"><text x="136" y="18" text-anchor="middle">2007</text><text x="400" y="18" text-anchor="middle">2023</text></g>
+${[[43,106,'#007566','U.S.',74,53],[133,67,'#bf572d','China',44,66]].map(([a,b,c,n,x,y])=>`<g fill="${c}"><path d="M136 ${a}L400 ${b}" stroke="${c}" stroke-width="3"/><circle cx="136" cy="${a}" r="6"/><circle cx="400" cy="${b}" r="6"/><text x="120" y="${a+5}" text-anchor="end">${n}  ${x}</text><text x="416" y="${b+5}">${n}  ${y}</text></g>`).join('')}</svg>`;
+function landscape(){
+ const [u,c]=facts(), behind=c-u;
+ return headline('AI-enabling goods','Who leads in AI-enabling exports?','Compare the breadth of U.S. and Chinese export specializations.',segment('year',['2007','2023'],+(s.year===2023)))+
+ `<div class="two"><section class="card chart"><div class="row startline"><h2>Export specializations</h2>${badge('Trade data · '+s.year)}</div>
+ ${meter(true,u)}${meter(false,c)}
+ <div class="row footnote"><span class="small">Each bar segment represents one of 103 goods.</span><button class="txt" data-act="methods">${icon('info')} How RCA works</button></div></section>
+ <section class="hero">${flare}<div class="label">U.S. position in ${s.year}</div><div class="mega">${behind>0?behind+1:-behind}</div><h2>${behind>0?'more goods to lead':'goods ahead of China'}</h2><p>${behind>0?`The U.S. needs ${behind} more to tie and one more to lead, if neither country loses ground and China adds no goods.`:`The U.S. led by ${-behind} goods. By 2023, China held a lead of 13.`}</p>${go(1,'Explore investment options')}</section></div>
+ <section class="card history"><div><div class="label">2007 to 2023</div><h2>The lead changed hands</h2><p>U.S. specializations fell by 21 while China gained 22. That’s a 43-good swing in the gap.</p><button data-act="dollar" class="txt">Explore a dollar target</button></div>${historyChart()}</section>`;
+}
+const slider=(key,label,min,max,v)=>`<div class="slider"><div class="row"><label for="n-${key}">${label}</label><input id="n-${key}" data-key="${key}" type="number" min="${min}" max="${max}" step="1" inputmode="numeric" value="${v}" required></div><input aria-label="${label} slider" type="range" id="r-${key}" data-key="${key}" min="${min}" max="${max}" value="${v}"></div>`;
+const baseline=()=>`<div class="row"><h2>Reference path</h2><span class="tag">${s.year} to 2035</span></div>
+ ${slider('net','China’s net change',-facts()[1],103-facts()[1],s.net)}
+ ${slider('loss','U.S. specializations lost',0,facts()[0],s.loss)}
+ ${slider('base','New U.S. entries without support',0,poss(),s.base)}`;
+const planControls=()=>`${slider('extra','Additional entries',0,poss()-s.base,s.extra[s.plan])}
+ ${slider('saved','Losses prevented',0,s.loss,s.saved[s.plan])}`;
+const amountbar=p=>`<span class="marker">${s.funds[p].map((n,i)=>`<i style="background:${colors[i]};flex:${n}"></i>`).join('')}</span>`;
+const need=r=>r.need_to_lead===null?'Lead unattainable':r.need_to_lead===0?`Ahead by ${r.total-r.rival}`:r.need_to_lead+' more to lead';
+function opportunities(){
+ return headline('Portfolio decision','Where would you put $1 billion?','Choose a five-year research strategy. You can adjust both plans in the next step.')+
+ `<div class="duo">${plans.map((plan,i)=>`<button data-set="plan" data-i="${i}" class="choice" aria-pressed="${i===s.plan}"><span class="row"><span class="label">Plan ${i?'B':'A'}</span><span class="radio"></span></span>
+ <strong>${i?'Protect existing strengths':'Enter new markets'}</strong><span class="desc">${i?'Improve manufacturing processes and train workers to help retain specializations at risk.':'Fund research and prototype testing to help new technologies reach buyers.'}</span>
+ ${amountbar(i)}<span class="legend">${names.map((k,j)=>legend(colors[j],money(s.funds[i][j]))).join('')}</span>
+ <span class="meta">${s.extra[i]} additional ${s.extra[i]===1?'entry':'entries'}, ${s.saved[i]} ${s.saved[i]===1?'loss':'losses'} prevented</span><span class="small">Assumed outcomes by 2035</span></button>`).join('')}</div>
+ <div class="row spaced"><div class="legend">${names.map((k,j)=>legend(colors[j],k)).join('')}</div>${go(2,'Test plan '+(s.plan?'B':'A'))}</div>
+ <section class="card spaced"><div class="row"><h2>Which goods would you prioritize?</h2><span class="tag">Selection criteria</span></div>
+ <div class="fact"><b>New entries</b><span>Check three years of export history and whether the country could sustain a new specialization.</span></div>
+ <div class="fact"><b>Retention</b><span>Look for a weakening export share, prior exits and a process or workforce constraint that research can address.</span></div>
+ <div class="fact"><b>Supply exposure</b><span>Consider import reliance, supplier concentration and alternatives.</span></div>
+ <p class="small">This workshop uses aggregate counts. Ranking individual goods requires a verified country-by-product dataset.</p></section>`;
+}
+function impact(){
+ const ref=calc(),a=calc(0),b=calc(1),r=s.plan?b:a,extent=Math.max(r.lead_target||103,a.total,b.total);
+ return `<div class="row"><h2>2035 comparison</h2>${badge('Scenario')}</div>
+ <div class="row result"><div><div class="small">${plans[s.plan]}</div><div class="score">${need(r)}</div></div><div class="big">${r.total}<span class="small"> U.S. goods</span></div></div>
+ <div class="row"><b>China ${r.rival}</b><span class="small">${r.lead_target===null?'All 103 goods held':'U.S. target to lead is '+r.lead_target}</span></div>
+ <div class="legend">${legend('#007566','Retained')}${legend('#a6ddcd','New')}${legend('#f3ddc9','Shortfall')}</div>
+ ${[ref,a,b].map((x,i)=>`<div class="summaryrow ${s.plan===i-1?'active':''}"><div class="row"><label>${['Reference',...plans][i]}</label><span class="small">${x.total} goods · ${need(x)}</span></div><div class="planbar" role="img" aria-label="${x.retained} retained, ${x.new} new, ${need(x)}">${[x.retained,x.new,x.need_to_lead||0].map((v,j)=>v?`<i style="width:${v*99/extent}%;background:${['#007566','#a6ddcd','#f3ddc9'][j]};color:${j===0?'white':'#153141'}">${v/extent>.068?v:''}</i>`:'').join('')}</div></div>`).join('')}
+ <p class="small">${r.retained} retained + ${r.new} new in your plan. ${r.need_to_lead===null?'A strict lead is impossible within this basket.':r.total>r.rival?'The U.S. would hold a lead.':r.total===r.rival?'A tie still requires one more good to lead.':`${r.need_to_tie} more would tie China.`}</p>`;
+}
+function budgetRow(){
+ const f=s.funds[s.plan],sum=f.reduce((a,b)=>a+b,0),left=1000-sum;
+ return `<div class="row"><b>${money(sum)} allocated</b><b style="color:${left<0?'var(--alert)':'var(--green)'}">${money(Math.abs(left))} ${left<0?'over budget':'left'}</b></div>${left<0?'<p class="warn">Reduce spending to confirm this plan.</p>':''}`;
+}
+function investment(){
+ const p=s.plan;
+ return headline('Five-year research portfolio','What would it take to lead?','Adjust the trade assumptions, then choose how to fund your strategy.',segment('plan',plans,p))+
+ `<div class="split plans"><section class="card">${baseline()}<div class="line"><h3>${plans[p]} assumptions</h3>${planControls()}</div><div class="small spaced" id="limit" role="status">Avoided losses cannot exceed reference losses. Entries must be new goods.</div></section>
+ <section class="card" id="impact" aria-live="polite">${impact()}</section></div>
+ <section class="card spaced"><div class="row"><h2>Allocate $1 billion</h2><span class="tag">USD millions</span></div><div class="duo">
+ <div class="amt">${s.funds[p].map((n,i)=>`<div class="row"><label class="numberlabel" for="b-${i}">${names[i]}</label><span class="amount">$ <input type="number" id="b-${i}" data-fund="${i}" min="0" max="1000" step="1" inputmode="numeric" value="${n}" required> M</span></div>`).join('')}</div>
+ <div><div id="budget" aria-live="polite" class="spaced">${budgetRow()}</div><p class="small">Changing allocations updates your balance only. There is no validated estimate of how many specializations a dollar of funding creates.</p>
+ <div class="actions"><button class="txt" data-act="defaults">Restore plan defaults</button><button class="primary" data-page="3" id="confirm" ${budgetOK(p)?'':'disabled'}>Choose a technology test</button></div></div>
+ </div></section>`;
+}
+
+function eventTitle(){
+ return s.event===0?'Will the United States specialize in more AI-enabling export goods than China in 2035?':s.event===1?`Will independent testing confirm 800 Gbps over ${s.reach} km by the end of 2028?`:'Will the selected performance frontier improve by more than 0.10 log units in the target year?';
+}
+function milestone(){
+ return s.tech===0?`Independent test at 800 Gbps over ${s.reach} km`:`Illustrative performance index from 100 to ${s.gain}`;
+}
+function gainResult(){
+ const jump=M.jump({prior:100,current:s.gain,direction:'higher',n_positive:40});
+ return `<div class="result"><div class="small">Change in log₁₀ frontier</div><div class="row"><strong class="big">${Math.log10(s.gain/100).toFixed(4)}</strong>${badge(jump?'Jump':'Below threshold')}</div></div><p class="small">The unrounded gain must exceed 0.10. This illustration assumes an eligible indicator with 40 positive listings in the target year.</p>`;
+}
+function tech(){
+ const end=s.reach===10?411:133;
+ return headline('Technical milestone','What would justify the next grant?','Explore a technical example independently of the trade calculation.',segment('tech',['Optical link','Frontier jump'],s.tech))+
+ `<div class="duo"><section class="card">${s.tech===0?`<div class="row"><h2>Optical transceiver</h2>${badge('Design target')}</div>
+ <p>Keep the rate fixed at 800 Gbps. Change how far the signal must travel.</p>
+ <div class="graphic"><svg viewBox="0 0 460 185" role="img" aria-label="Illustration of two transceivers connected over ${s.reach} kilometers">
+ <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#dce7ea" stroke-width=".8" fill="none"/></pattern></defs><rect width="460" height="185" fill="url(#grid)"/>
+ <g font-size="14" fill="#365564" text-anchor="middle"><text x="230" y="32" font-weight="600">800 Gbps</text><path d="M48 98H412" stroke="#adc4ca" stroke-width="3" stroke-dasharray="5 4"/><path d="M48 98H${end}" stroke="#007566" stroke-width="4"/>
+ ${[48,end].map((x,i)=>`<g transform="translate(${x},98)"><rect x="-22" y="-21" width="44" height="42" fill="#143947" rx="6"/><rect x="-14" y="-11" width="28" height="17" fill="#6adebb" rx="2"/><path d="M-12 12h12m3 0h9" stroke="white" stroke-width="3"/><text y="-33">${i?'Receive':'Send'}</text></g>`).join('')}
+ <path d="M48 145H412" stroke="#9cb2b9"/>${[0,2,4,6,8,10].map(i=>`<path d="M${48+i*36.4} 140v10" stroke="#718b98"/><text x="${48+i*36.4}" y="169">${i} km</text>`).join('')}</g></svg></div>
+ <div class="row"><b>Required reach</b>${segment('reach',['2 km','10 km'],+(s.reach===10))}</div>`:
+ `<div class="row"><h2>FPGA performance frontier</h2>${badge('Illustration')}</div>
+ <p>Suppose the previous logic cell count frontier had an index of 100. What would qualify as a jump?</p>
+ ${slider('gain','New frontier index',100,170,s.gain)}<div id="gainResult" aria-live="polite">${gainResult()}</div>
+ <div class="chips spaced"><button class="chip" data-act="g125">Try 125</button><button class="chip" data-act="g130">Try 130</button></div>`}
+ </section><section class="card"><div class="label">Next funding decision</div><h2 class="spaced">${s.tech?'Did performance genuinely advance?':'Can a third party reproduce the result?'}</h2>
+ ${s.tech?`<div class="fact"><b>Measure</b><span>Use the running maximum of the annual 99th percentile for a measure where higher is better.</span></div><div class="fact"><b>Sample</b><span>Require 40 positive observations per eligible year and eight eligible years. Leave missing years unscored.</span></div><div class="fact"><b>Decision</b><span>Verify the metric, sample and year before using a jump in the funding review.</span></div>`:
+ `<div class="fact"><b>Milestone</b><span>Publish independent test results for ${s.reach} km at 800 Gbps by December 31, 2028.</span></div>
+ <div class="fact"><b>Still needed</b><span>Choose the prototype, fiber type, error tolerance, protocol and independent testing lab.</span></div>
+ <div class="fact"><b>Decision</b><span>If the prototype misses its target, compare alternative designs before funding scale-up.</span></div>`}
+ <div class="actions"><button class="primary" data-act="useTech">Review this question</button></div></section></div>
+ <section class="card spaced"><h2>How the research informs the decision</h2><div class="three spaced">
+ <div><h3>Design history</h3><p class="small">Check whether a feature recurs in later designs. A similar feature in another family is a lead for further research.</p></div>
+ <div><h3>Knowledge reuse</h3><p class="small">Trace papers and patent families shared across comparable products. Reuse counts cannot establish a dollar cost.</p></div>
+ <div><h3>Alternative approaches</h3><p class="small">Search for technologies that perform the same function. Verify power, reliability and test conditions before comparing them.</p></div></div></section>`;
+}
+function evidence(){
+ const nr=s.event===0,op=s.event===1;
+ const rules=nr?'Use the same 103 HS 2007 codes and the first agreed release covering 2035. A tie resolves to No. Missing required coverage defers the decision.':op?`Require a public independent report confirming the specific prototype, fiber and error limit at ${s.reach} km by December 31, 2028.`:'Define the metric, direction, eligible years and target calendar year in advance. Use the unrounded base-10 log gain from the previous frontier.';
+ const wait=nr?'Freeze the product list and resolution vintage.':op?'Specify the prototype and the full test protocol.':'Confirm the metric, eligible history and year.';
+ const armTitles=['Question only','Add historical data','Add research evidence'];
+ const details=['Keep the event and resolution criteria identical across all three forecasts. This condition includes no additional study notes.',nr?'Add the dated U.S. and China specialization counts after verifying the basket and historical series.':'Add verified performance history and the number of eligible observations in each year.',nr?'Keep the same trade history. Add reviewed findings on entry, retention and import exposure, including contrary evidence.':'Keep the same historical evidence. Add verified findings about technical feasibility, relevant design families and competing approaches.'];
+ return headline('Preseen experiment','What evidence would change your mind?','Compare information given to a forecaster for the same event.')+
+ `<div class="split"><section class="card"><label class="label" for="event">Forecast question</label>
+ <select id="event"><option value="0" ${nr?'selected':''}>National export breadth · 2035</option><option value="1" ${op?'selected':''}>Optical test · 2028</option><option value="2" ${s.event===2?'selected':''}>Performance jump · Draft</option></select>
+ <h2 class="spaced">${eventTitle()}</h2><p class="small">${rules}</p>
+ <div class="notice spaced"><b>Draft only.</b> ${wait} No forecast has been submitted.</div>
+ <label class="line" style="display:block;font-weight:600" for="memo">What would you check before funding?</label>
+ <textarea id="memo" rows="3" maxlength="240" placeholder="For example, require an independent test before the next grant.">${escapeText(s.note)}</textarea><p class="small">Included in your brief. Cleared on reset.</p></section>
+ <section class="card"><div class="row"><h2>Forecast inputs</h2><span class="tag">Offline preview</span></div>
+ <p class="small">Choose a condition to see what the forecaster would receive.</p><div class="spaced">${segment('arm',['P0','P1','P2'],s.arm)}</div>
+ <h3 class="spaced">${armTitles[s.arm]}</h3><p>${details[s.arm]}</p>
+ <table class="et spaced"><thead><tr><th>Arm</th><th>Inputs</th><th>Status</th></tr></thead><tbody>${armTitles.map((t,i)=>`<tr><td>P${i}</td><td>${t}</td><td>${i===2?'Needs review':'Not run'}</td></tr>`).join('')}</tbody></table>
+ <p class="small">${nr?'Short-term entry estimates cannot predict the national lead in 2035.':op?'A successful test does not guarantee market entry.':'Compare a jump only with the same indicator and forecast horizon.'} Score accuracy after outcomes are known.</p>
+ <div class="actions"><button class="primary" data-act="brief">${icon('brief')} View decision brief</button></div></section></div>`;
+}
+function brief(){
+ const ref=calc(),a=calc(0),b=calc(1),list=[ref,a,b],row=(title,key)=>`<tr><td>${title}</td>${list.map(r=>`<td>${r[key]??'Impossible'}</td>`).join('')}</tr>`;
+ return `<div class="brief"><div class="kicker">APTO Technology Investment Studio</div><h2 id="modal-title">Investment decision brief</h2>
+ <p><b>${plans[s.plan]} · ${money(s.funds[s.plan].reduce((a,b)=>a+b,0))} allocated over five years</b></p>
+ <p>In ${s.year}, the U.S. specialized in ${facts()[0]} of 103 AI-enabling export goods and China in ${facts()[1]}. The reference path assumes a net change of ${s.net>0?'+':''}${s.net} for China, ${s.loss} U.S. losses and ${s.base} new U.S. entries.</p>
+ <table><thead><tr><th>2035 assumptions</th><th>Reference</th><th>A. Entry</th><th>B. Retention</th></tr></thead><tbody>
+ ${row('U.S. retained','retained')}${row('U.S. new','new')}${row('U.S. total','total')}${row('China total','rival')}${row('More to lead','need_to_lead')}</tbody></table>
+ <p class="small">Selected allocation in USD millions. ${names.map((v,i)=>v+' '+s.funds[s.plan][i]).join(', ')}. Balance ${money(1000-s.funds[s.plan].reduce((a,b)=>a+b,0))}.</p>
+ <h3>Technical check</h3><p>${milestone()}. This is an independent illustration. Its export impact has not been established.</p>
+ <h3>Forecast question</h3><p>${eventTitle()} <b>Preseen · Not submitted.</b> P${s.arm} is selected for review.</p>
+ <div class="decision"><b>Before the next grant</b><p>${escapeText(s.note)||'Which assumptions need independent evidence before you would approve the next round of funding?'}</p></div>
+ <p class="small">Source — APTO research team, Dec 1, 2026, slides 3 and 5–6. Historical counts use export RCA above 1. All future changes and budgets are workshop assumptions. Funding effects are unverified.</p></div>`;
+}
+function dollarResult(){
+ const r=M.cagr(s.usd,s.target,s.years);
+ return `<div class="result"><strong class="big">${r===null?'Unavailable':(r*100).toFixed(2)+'%'}</strong><p>${r===null?'Use a positive starting value and a positive duration.':'Annual compound growth to tie. A lead requires exceeding the unrounded rate.'}</p></div>`;
+}
+function openModal(kind){
+ let page='';
+ if(kind==='methods')page=`<div class="methods"><h2 id="modal-title">Data &amp; methods</h2><h3>What counts as a specialization?</h3><p>Revealed comparative advantage (RCA) divides a good’s share of a country’s merchandise exports by its share of world merchandise exports. The Studio counts each distinct good with RCA above 1.</p>
+ <p>The denominator includes all merchandise. A country may export a product even when its RCA is below 1. The count measures export breadth. It cannot establish domestic production capacity or AI-specific revenue.</p>
+ <h3>What the data cover</h3><p>The APTO research team reported two observations for a 103-good basket using six-digit HS 2007 codes. The comparison connects two endpoints. No intervening years are estimated.</p>
+ <p class="small">Source — APTO research presentation, December 1, 2026, slides 3 and 5–6. Original country-level counts await local replication. Item rankings and live forecasts are unavailable in this workshop.</p>
+ <h3>What the 2035 scenario means</h3><p>Retained goods plus new entries give the U.S. total. A lead requires one more good than China. If China holds all 103, a lead is impossible. Budgets and changes are hypothetical. No data are submitted to Preseen.</p></div>`;
+ if(kind==='dollar')page=`<h2 id="modal-title">Growth needed to tie</h2><p class="muted">Illustrative dollar values, separate from reported counts.</p>${slider('usd','U.S. starting exports ($B)',0,500,s.usd)}${slider('target','Comparator’s target ($B)',0,500,s.target)}${slider('years','Years',0,30,s.years)}<div id="rate" aria-live="polite">${dollarResult()}</div>`;
+ if(kind==='brief'){
+  const ok=budgetOK(0)&&budgetOK(1)&&!$('main input:invalid');
+  page=ok?brief()+`<div class="actions">${go(4,'Edit decision','secondary')}<button class="primary" data-act="print">${icon('print')} Print or save PDF</button></div>`:
+  `<h2 id="modal-title">Check the investment plans</h2><p>Correct invalid entries and bring both plans within $1 billion before exporting the decision brief.</p><div class="actions">${go(2,'Review allocations')}</div>`;
+ }
+ if(kind==='reset')page=`<h2 id="modal-title">Reset this session?</h2><p>Clear the note and restore both plans, the 2023 comparison and all starting assumptions.</p><div class="actions"><button class="secondary" data-act="close">Cancel</button><button class="primary" data-act="erase">Reset session</button></div>`;
+ $('#sheet').innerHTML=`<div class="toolbar"><span class="label">APTO workshop</span><button aria-label="Close" data-act="close">${icon('close')}</button></div>`+page;
+ $('#modal').showModal();$('#modal').scrollTop=0;
+}
+function render(move=false){
+ $$('#tabs button').forEach((b,i)=>{if(i===s.page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ $('#main').innerHTML=[landscape,opportunities,investment,tech,evidence][s.page]();
+ if(move){$('#main').focus({preventScroll:true});window.scrollTo(0,0);$('#tabs [aria-current]').scrollIntoView({block:'nearest',inline:'nearest'})}
+}
+function setInput(key,v){
+ const p=s.plan;
+ if(['saved','extra'].includes(key))s[key][p]=v;else s[key]=v;
+ let changed=false;
+ for(let i=0;i<2;i++){
+  if(s.saved[i]>s.loss){s.saved[i]=s.loss;changed=true}
+  if(s.extra[i]>poss()-s.base){s.extra[i]=poss()-s.base;changed=true}
+ }
+ if($('#impact')){
+  for(const t of ['extra','saved'])$$('[data-key="'+t+'"]').forEach(el=>{el.max=t==='extra'?poss()-s.base:s.loss;el.value=s[t][p]});
+  $('#impact').innerHTML=impact();
+  $('#limit').textContent=changed?'Plan counts were capped at the available losses or unheld goods.':'Avoided losses cannot exceed reference losses. Entries must be new goods.';
+ }
+ if($('#gainResult'))$('#gainResult').innerHTML=gainResult();
+ if($('#rate'))$('#rate').innerHTML=dollarResult();
+}
+function updateBtn(){
+ if($('#confirm'))$('#confirm').disabled=!budgetOK(s.plan)||!!$('main input:invalid');
+}
+document.addEventListener('input',e=>{
+ const t=e.target,k=t.dataset.key;
+ if(t.id==='memo'){s.note=t.value;return}
+ if(t.id==='event'){s.event=+t.value;render();$('#event').focus({preventScroll:true});return}
+ if(!t.matches('input'))return;
+ if(!t.validity.valid){updateBtn();if(t.dataset.fund!==undefined)$('#budget').innerHTML='<p class="warn">Enter a whole amount from 0 to 1,000.</p>';return}
+ if(k){$$('input[data-key="'+k+'"]').forEach(el=>{if(el!==t)el.value=t.value});setInput(k,+t.value)}
+ if(t.dataset.fund!==undefined){s.funds[s.plan][+t.dataset.fund]=+t.value;$('#budget').innerHTML=budgetRow()}
+ updateBtn();
+});
+document.addEventListener('change',e=>{
+ const t=e.target;
+ if(t.matches('input')&&!t.validity.valid){
+  const k=t.dataset.key;
+  t.value=k?(Array.isArray(s[k])?s[k][s.plan]:s[k]):s.funds[s.plan][+t.dataset.fund];
+  if($('#budget'))$('#budget').innerHTML=budgetRow();
+  updateBtn();$('#announce').textContent='Invalid value. Restored last valid amount.';
+ }
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const {page,set,i,act}=b.dataset;
+ if(page!==undefined){$('#modal').close();s.page=+page;render(true);return}
+ if(set){
+  if(set==='year'){const val=+i===1?2023:2007;if(s.year===val)return;s.year=val;s.net=Math.min(s.net,103-facts()[1]);s.net=Math.max(s.net,-facts()[1]);s.loss=Math.min(s.loss,facts()[0]);s.base=Math.min(s.base,poss());setInput('base',s.base)}
+  else if(set==='reach'){s.reach=+i===0?2:10;s.event=1}
+  else {s[set]=+i;if(set==='tech')s.event=s.tech===0?1:2}
+  render();$('[data-set="'+set+'"][data-i="'+i+'"]')?.focus({preventScroll:true});return;
+ }
+ if(['methods','dollar','brief','reset'].includes(act))openModal(act);
+ if(act==='close')$('#modal').close();
+ if(act==='erase'){$('#modal').close();s=fresh();$('#sheet').replaceChildren();$('#print').replaceChildren();render(true);$('#announce').textContent='New session started.'}
+ if(act==='print'){$('#print').innerHTML=brief();$('#modal').close();window.print()}
+ if(act==='defaults'){const d=fresh();s.funds[s.plan]=d.funds[s.plan];s.extra[s.plan]=Math.min(d.extra[s.plan],poss()-s.base);s.saved[s.plan]=Math.min(s.loss,d.saved[s.plan]);render()}
+ if(act==='g125'||act==='g130'){s.gain=Number(act.slice(1));render()}
+ if(act==='useTech'){s.event=s.tech===0?1:2;s.page=4;render(true)}
+});
+window.addEventListener('beforeprint',()=>{$('#print').innerHTML=budgetOK(0)&&budgetOK(1)&&!$('main input:invalid')?brief():'Correct the budget and input values to print this brief.'});
+window.addEventListener('afterprint',()=>$('#print').replaceChildren());
+$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))$('#modal').close()});
+$$('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
+$('#tabs').innerHTML=routes.map((r,i)=>`<button data-page="${i}">${icon(['chart','grid','tune','chip','book'][i])}${r}</button>`).join('');
+render();
+})();
+
+</script>
+</body>
+</html>
+<!-- APTO offline workshop build v1 -->
