@@ -1,0 +1,55 @@
+{
+  "local_record": {
+    "preview_only": true,
+    "dispatch_allowed": false,
+    "event_id": "us-china-ai-export-breadth-2035-v1",
+    "event_kind": "national",
+    "cutoff": "2026-12-16",
+    "target_end": "2035-12-31",
+    "resolve_after": null,
+    "snapshot_id": "APTO-replay-2023",
+    "arm": "P1",
+    "status": "draft",
+    "replicate": 1,
+    "external_question_id": null,
+    "external_task_id": null,
+    "forecast_probability": null,
+    "blockers": [
+      "Attach the exact 103-code basket or its accessible, versioned reference to the same question in every arm.",
+      "Agree on coverage, code changes, missing-data rules and the date for checking the BACI release.",
+      "Review the entire question and all context for external sharing. Refresh the cutoff when preparing a new live run.",
+      "Reproduce both years from the frozen release, approve evidence and review costs."
+    ],
+    "candidate_evidence": [
+      {
+        "id": "trade-counts-2023",
+        "layer": "trade",
+        "available_on": "2026-12-01",
+        "source": "APTO research presentation, 2026-12-01, slides 3, 5 and 6",
+        "summary": "In the working 103-good basket, the United States had 74 export specializations in 2007 and 53 in 2023. China's counts were 44 and 66.",
+        "limitation": "These are historical export specialization counts. They do not measure domestic capacity, production or an effect of research funding.",
+        "share": "review"
+      }
+    ],
+    "selected_for_dispatch": [],
+    "experiment_notes": {
+      "P0": "Use the common question alone, omitting context. Request approval separately.",
+      "P1": "Shown here as a local draft for review. No evidence has been cleared.",
+      "P2": "Retain the exact approved P1 history and add separately approved research. No P2 evidence is attached.",
+      "independence": "Use separate external question and task IDs per arm and replicate. This national event has no M or H baseline."
+    }
+  },
+  "body_preview": {
+    "question": {
+      "type": "binary",
+      "title": "Will the United States specialize in more AI-enabling export goods than China in 2035?",
+      "description": "Compare the US and China using the same frozen set of 103 AI-enabling HS 2007 six-digit goods. No specific intervention is assumed.",
+      "resolution_criteria": "Use the first CEPII BACI HS 2007 release covering 2035 with the agreed country and product coverage. For each country count distinct goods in the frozen basket whose share in its merchandise exports, divided by the corresponding share in world merchandise exports, is strictly above one. Both denominators use all merchandise. Resolve Yes if the US count exceeds China's, No if it is lower or tied. Defer if critical observations or the agreed classification are unavailable."
+    },
+    "context": [
+      {
+        "text": "In the working 103-good basket, the United States had 74 export specializations in 2007 and 53 in 2023. China's counts were 44 and 66. These are historical export specialization counts. They do not measure domestic capacity, production or an effect of research funding. Source: APTO research presentation, 2026-12-01, slides 3, 5 and 6."
+      }
+    ]
+  }
+}
