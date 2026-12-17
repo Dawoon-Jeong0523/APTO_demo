@@ -17,7 +17,8 @@ from zipfile import ZipFile, ZipInfo, ZIP_STORED
 SRC = Path(__file__).resolve().parent
 DEFAULT = SRC.parent / "index.html"
 PARTS = (("/*STYLE*/", "studio.css", "style"),
-         ("/*MODEL*/", "model.js", "script"),
+         ("/*TRADE*/", "trade.js", "script"),
+         ("/*DATA*/", "data.js", "script"),
          ("/*STUDIO*/", "studio.js", "script"))
 STAMP = b"APTO offline workshop build v1"
 TRAILER = b"<!-- " + STAMP + b" -->\n"
@@ -79,11 +80,11 @@ def audit(page):
     parser.close()
 
 
-def assemble():
+def assemble(private=None):
     frame = read_part("frame.html")
     for token, name, tag in PARTS:
         check(frame.count(token) == 1, f"Expected exactly one {token} in frame.html")
-        content = read_part(name)
+        content = private if name == "data.js" and private is not None else read_part(name)
         check(not re.search(r"</" + tag + r"\b", content, re.I), f"Closing {tag} tag in {name}")
         check(not any(marker in content for marker, _, _ in PARTS), f"Nested placeholder in {name}")
         frame = frame.replace(token, content)

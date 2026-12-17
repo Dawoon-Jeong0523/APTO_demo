@@ -1,56 +1,28 @@
 # APTO Technology Investment Studio
 
-[Open the public workshop](https://apto-investment-studio.wholedelta17.chatgpt.site) · [Print the booth QR sign](APTO_Studio_Booth_QR.pdf)
+This branch studies five-year export and import paths for one HS6 product and the directed supplier relationships implied by the two margins. The three views use the same year, product and focal economy.
 
-**Where would you invest $1 billion over five years?** The visitor weighs entering new export markets against retaining existing U.S. specializations in AI-enabling goods. The session ends with a technical milestone and a printable decision brief.
+**Offline workshop.** Open [index.html](index.html) directly in a browser. The file is self-contained and includes synthetic examples only. The [source preview](websrc/preview.html) uses neighboring files. The clean Slurm build reproduced the candidate byte for byte. The synthetic browser review passed on Firefox 78.9, including both screen sizes, all four paths, panel visibility, reset and offline loading.
 
-## Run the 90-second demonstration
+**Research status.** The full run passed all 16 analytical stages and 12 offline browser checks. The concentrated trade cases passed the numerical tests. The private build covers 103 product codes and 228 economies. Only two country–product pairs have precomputed alternative paths. The repository workshop contains no private trade records or empirical estimates. No deployment is part of this branch.
 
-1. In **Trade landscape**, compare 2007 with 2023. In 2023 the U.S. had 53 specializations and China had 66. Holding China fixed, gaining 13 would tie and 14 would put the U.S. ahead.
-2. Return to 2023 and select **Explore investment options**. Choose Plan B, then **Test plan B**. Both plans start at 58 goods in 2035 under different assumptions. The reference path has 55. China has 69.
-3. In **Investment plans**, reduce U.S. losses from four to zero. Plan B can no longer prevent two losses. Plan A now has 62 goods and B has 60. Discuss what evidence would justify either assumption. Adjust funding separately to check feasibility against the cap.
-4. Choose **Technology test**. Compare the requirements for an 800 Gbps link over 2 km and 10 km, or try a performance jump. Open **Evidence review** and discuss how a forecaster might assess the same question with different evidence.
-5. Add a short decision note, open **Decision brief**, then print or save it. Use **Reset** before the next visitor. Notes are held in page memory and cleared on reset or reload. A printed or downloaded copy stays with its recipient.
+**Forecast interpretation.** In the held-out 2023 and 2024 comparisons, persistence matched or improved on average trade forecast errors at one, three and five years. It also gave lower average directed-edge errors at every tested horizon. Use the network to explore conditional changes. Five-year probabilities are uncalibrated.
 
-## Evidence and scope
+## Working with the preview
 
-The workshop uses two country-level snapshots reported in the December 1, 2026 APTO research presentation, slides 3 and 5–6. A specialization means export RCA strictly above 1 for a good in a fixed basket of 103 HS 2007 goods. The count measures export breadth. It does not measure total exports, domestic output or general AI capability. Product-level replication remains a Midway task.
+1. Start with Korea, HS 903141 and the US and Japan panels. Switch between dollars and RCA. Each chart keeps the observation boundary fixed. Panel visibility only affects the display.
+2. Set the first year and percentage-point or dollar adjustment separately for exports and imports. Try B, X, M and J. The fixed-world experiment redistributes the offset. The flexible-world experiment allows the total to change.
+3. Compare a future baseline with the observed network. Switch to the alternative in that same future year. Select a supplier or customer to inspect its contribution and the rest of the basket. Check for no change and for a change of role without a change in suppliers.
+4. Reset the session. No network calls, credentials, live forecasting service or external submission are required.
 
-All future entries, losses, dollar targets, technical tests and budgets are illustrative. The calculator keeps funding allocations separate from assumed effects. No estimated policy multiplier or measured probability is available. The Preseen section previews evidence conditions locally. It submits nothing and has no credentials. Research-specific code and data checks are documented in the private kit.
+The interactive fixture uses invented levels, weights, thresholds and a constant synthetic remainder. No fixture represents a country's measured trade. The private package uses the full merchandise matrices and bilateral data. It permits only the generated experiments. Empirical uncertainty is withheld when unsupported. The earlier entry, budget and technology examples remain available in the historical base commit.
 
-## Use or rebuild offline
+## Reproducing the research
 
-Open the repository's `index.html` directly in a modern browser. No server, account or network is needed. For the booth, copy only that file or distribute the ZIP made below. Use Python 3.11+ and Node.js 18+ for development. No package installation is required.
+[Study guide](trade/README.md) · [Analysis configuration](trade/config.json) · [Table keys](trade/TABLES.md)
 
-```bash
-python3 -B websrc/build.py --zip APTO_Studio_Offline_Demo.zip
-node websrc/model.test.cjs
-(
-  cd websrc
-  python3 -B -m unittest -v test_forecast
-  python3 -B forecast.py preview --event national-2035 --arm P1
-  python3 -B forecast.py import-response --fixture partial --dry-run
-)
-```
+From an authorized login shell, set `EC_ROOT` to the read-only research root and `RUN_HOME` to a private directory outside Git. Set `STUDY_PYTHON` and `STUDY_NODE` to the absolute paths of the Python and Node executables if they are not on PATH. Submit with `WAIT_FOR_JOB=1 bash trade/run.sh full`. Use `smoke` for the first real case and `resume` after an interrupted run.
 
-Edit `websrc/frame.html`, `studio.css`, `model.js` and `studio.js` under `websrc/`, then rebuild. The preview should report `blocked`. An incomplete fixture should be held with a null probability. The public site serves the reviewed standalone page on a separate host. Pushing to this private repository does not update that site automatically. Republish only the checked HTML after changes. Keep the private kit, raw data, credentials, logs and request drafts off all public hosts.
+The batch job rebuilds the old and new applications in separate clean directories. It runs the archived Node and Python tests and the new accounting, scenario and offline browser checks. A candidate in `$RUN_HOME/release/index.html` contains only the teaching data. The empirical file in `$RUN_HOME/full/private/index.html` is restricted to the analysis environment.
 
-## Continue on Midway
-
-The published workshop is the starting implementation. The English design sets out the subsequent research workflow and verification gates. Place this checkout under `/project/jevans/Dawoon/APTO_tool` or merge the kit into the existing project without overwriting local work.
-
-- [Start here](docs/APTO_Midway_Build_EN/START_HERE.md)
-- [English implementation design (PDF)](docs/APTO_Midway_Build_EN/APTO_Studio_Implementation_Design_EN.pdf) and [editable Word copy](docs/APTO_Midway_Build_EN/APTO_Studio_Implementation_Design_EN.docx)
-- [English coding prompt](docs/APTO_Midway_Build_EN/APTO_Midway_Build_Prompt_EN.md)
-- [Technical appendix, source inventory and checks](docs/APTO_Midway_Build_EN/technical_appendix/README_EN.md)
-
-```bash
-cd /project/jevans/Dawoon/APTO_tool/docs/APTO_Midway_Build_EN
-sha256sum -c SHA256SUMS
-cd technical_appendix
-python3 -B validate_sources.py
-python3 -B check_cases.py
-python3 -B test_contracts.py -v
-```
-
-Use the build prompt in a Midway coding session with permission to read the project directories. The package tests check consistency and arithmetic. They do not establish that a given Midway path exists or that the original results replicate. The source inventory is a set of candidates for review.
+The [original technical kit](docs/APTO_Midway_Build_EN/technical_appendix/README_EN.md) remains internal. The original workshop, deployment settings and published material are outside the scope of this change.
