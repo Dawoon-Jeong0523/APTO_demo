@@ -1,5 +1,9 @@
 # APTO Technology Investment Studio
 
+[Open the live trade demo](https://dawoon-jeong0523.github.io/APTO_demo/) · [Download the standalone HTML](https://github.com/Dawoon-Jeong0523/APTO_demo/raw/gh-pages/index.html)
+
+The web demo uses synthetic data. Select Korea, HS 903141 and 2029. Choose **Joint** to compare both trade changes with the baseline, then switch between **Incoming** and **Outgoing** to follow the supplier links.
+
 This branch studies five-year export and import paths for one HS6 product and the directed supplier relationships implied by the two margins. The three views use the same year, product and focal economy.
 
 **Offline workshop.** Open [index.html](index.html) directly in a browser. The file is self-contained and includes synthetic examples only. The [source preview](websrc/preview.html) uses neighboring files. The clean Slurm build reproduced the candidate byte for byte. The synthetic browser review passed on Firefox 78.9, including both screen sizes, all four paths, panel visibility, reset and offline loading.
